@@ -18,3 +18,8 @@ updates:
       interval: "daily"
     labels:
       - "chore"
+    groups:
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
