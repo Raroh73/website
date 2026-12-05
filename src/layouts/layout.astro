@@ -4,10 +4,12 @@ import Bluesky from "@icons/bluesky.svg";
 import Github from "@icons/github.svg";
 
 interface Props {
+  type: "website" | "article";
   title: string;
   description?: string;
 }
 
+const url = new URL(Astro.url.pathname, Astro.site);
 const year = new Date().getFullYear();
 ---
 
@@ -19,6 +21,10 @@ const year = new Date().getFullYear();
     <title>{Astro.props.title} | Raroh73</title>
     <meta name="author" content="Raroh73" />
     <meta name="description" content={Astro.props.description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:type" content={Astro.props.type} />
+    <meta property="og:title" content={Astro.props.title} />
+    <meta property="og:description" content={Astro.props.description} />
     <link rel="icon" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <Font cssVariable="--font-inter" preload />
