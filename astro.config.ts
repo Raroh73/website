@@ -9,11 +9,11 @@ export default defineConfig({
   }),
   fonts: [
     {
-      name: "Inter",
+      name: "Inter Variable",
       cssVariable: "--font-inter",
       provider: fontProviders.npm(),
       styles: ["normal"],
-      weights: ["400", "700"],
+      weights: ["100 900"],
     },
   ],
   integrations: [sitemap()],
