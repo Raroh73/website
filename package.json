@@ -35,7 +35,7 @@
     "astro": "7.5.1"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "3.7.7",
+    "@astrojs/sitemap": "3.7.8",
     "@biomejs/biome": "2.6.10",
     "@playwright/test": "1.65.2",
     "@types/node": "26.6.11",
