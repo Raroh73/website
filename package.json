@@ -31,7 +31,7 @@
     "typescript:check": "tsc --noEmit"
   },
   "dependencies": {
-    "@astrojs/node": "11.2.0",
+    "@astrojs/node": "11.2.1",
     "astro": "7.5.2"
   },
   "devDependencies": {
