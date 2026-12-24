@@ -28,7 +28,7 @@
     "playwright:test": "playwright test",
     "vitest:unit": "vitest run --project unit",
     "vitest:test": "vitest run",
-    "typescript:check": "tsc --noEmit"
+    "typescript:check": "tsc --noEmit --runExternalCode"
   },
   "dependencies": {
     "@astrojs/node": "11.2.1",
@@ -36,6 +36,7 @@
   },
   "devDependencies": {
     "@astrojs/sitemap": "3.7.8",
+    "@astrojs/ts-content-mapper": "0.2.1",
     "@biomejs/biome": "2.6.11",
     "@playwright/test": "1.66.1",
     "@types/node": "26.6.12",
