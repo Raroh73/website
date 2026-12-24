@@ -3,7 +3,6 @@ import sitemap from "@astrojs/sitemap";
 import { defineConfig, fontProviders } from "astro/config";
 
 export default defineConfig({
-  site: "https://raroh73.com",
   adapter: node({
     mode: "standalone",
   }),
@@ -17,4 +16,5 @@ export default defineConfig({
     },
   ],
   integrations: [sitemap()],
+  site: "https://raroh73.com",
 });
