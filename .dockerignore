@@ -1,5 +1,4 @@
 .astro/
-.devcontainer/
 .github/
 dist/
 node_modules/
