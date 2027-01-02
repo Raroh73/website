@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@astrojs/node": "11.2.3",
-    "astro": "7.5.4"
+    "astro": "7.5.5"
   },
   "devDependencies": {
     "@astrojs/sitemap": "3.7.8",
